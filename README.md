@@ -80,7 +80,6 @@ I’m particularly interested in:
 
 ## 📚 Currently Learning
 
-> Always learning and experimenting with:
 - Advanced Linux Internals
 - Network Protocol Analysis
 - Threat Detection & Response
