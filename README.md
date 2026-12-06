@@ -3,92 +3,38 @@
 </div>
 
 
-<h1 align="center">👋 Hi, I'm Mostafa</h1>
+# Mostafa Khoshsiyar
 
-<p align="center">
-Master's Student | Linux & Network Security Enthusiast
-</p>
+**MSc Cybersecurity @ Radboud University | Penetration Testing & Network Security**
 
----
+Cybersecurity master's student with a background in Computer Engineering and practical experience in Linux administration, network security, and software security.
 
-## 🎓 About Me
+My interests focus on penetration testing, vulnerability analysis, and Linux systems.
 
-I'm a Master's student specializing in secure infrastructure, Linux systems, and network security.
+## Featured Projects
 
-I focus on designing, hardening, and monitoring reliable systems with security-first principles.
+| Project | Key contributions |
+|---|---|
+| [SOC Lab](https://github.com/mosi1910/soc-lab) | Designed a segmented network, simulated attacks, developed Suricata detection rules, and automated security alerts. |
+| [libmobi Security Research](https://github.com/mosi1910/libmobi-honggfuzz-security-research) | Conducted 21 numbered fuzzing campaigns, reproduced a historical memory-safety vulnerability, and reduced corpus size by 42.57% while retaining recorded coverage. |
+| [ChaCha20 — ARM Cortex-M4](https://github.com/mosi1910/chacha20-cortex-m4-jasmin) | Implemented and optimized ChaCha20 in Jasmin, passed 708 extended differential tests, and met the hardware performance target. |
+| [Web Tracking & Privacy Analyzer](https://github.com/mosi1910/web-tracking-privacy-analyzer) | Developed a Python tool for analyzing HTTP traffic, cookies, and third-party tracking across four browsing configurations. |
 
-I’m particularly interested in:
+## Technical Skills
 
-- Secure Linux systems  
-- Network architecture & protocol design  
-- Infrastructure hardening  
-- Monitoring & reliability engineering  
+- **Offensive Security:** Nmap, Burp Suite, Metasploit, Kali Linux
+- **Network Security:** Wireshark, TCP/IP, DNS, HTTP/HTTPS, TLS
+- **Linux & Infrastructure:** SSH, Nginx, iptables, UFW, Fail2Ban, Vagrant
+- **Detection Engineering:** Suricata, Cowrie, Grafana
+- **Software Security:** Honggfuzz, AddressSanitizer, Valgrind
+- **Programming & Development:** Python, Bash, C, Git
 
----
+## Experience & Development
 
-## 🖥 Linux & System
+- Linux administration and security internship
+- Hack The Box Academy — Penetration Tester Job Role Path (in progress)
+- Nymacon CTF participant
 
-<div align="center">
+## Contact
 
-![Linux](https://img.shields.io/badge/Linux-23272E?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-0F94D2?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash_Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge)
-
-</div>
-
----
-
-## 🌐 Networking
-
-<div align="center">
-
-![TCP/IP](https://img.shields.io/badge/TCP/IP-1F425F?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
-
-</div>
-
----
-
-## 🔐 Security
-
-<div align="center">
-
-![iptables](https://img.shields.io/badge/iptables-CC0000?style=for-the-badge)
-![UFW](https://img.shields.io/badge/UFW-F47421?style=for-the-badge)
-![Fail2Ban](https://img.shields.io/badge/Fail2Ban-000000?style=for-the-badge)
-![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-F80000?style=for-the-badge)
-![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge)
-
-</div>
-
----
-
-## 🧪 Security Labs & Projects
-
-- 🔐 Linux Hardening Lab (SSH, UFW, Fail2Ban configuration)
-- 🌐 Network Traffic Analysis with Wireshark
-- 🛡 Firewall Rules Design with iptables
-- 📊 Log Monitoring & SIEM Practice Environment (Snort, Suricata)
-- 🐳 Secure Dockerized Service Deployment
-- 🧪 Pentesting Experiments (Metasploit, Burp Suite, Kali Linux)
-
----
-
-
-## 📚 Currently Learning
-
-- Advanced Linux Internals
-- Network Protocol Analysis
-- Threat Detection & Response
-- Secure Infrastructure Design
-
----
-
-## 📫 Connect
-
-- GitHub: https://github.com/mosi1910  
-- LinkedIn: https://www.linkedin.com/in/mostafa-khoshsiyar-683150158  
-- Email: m.khoshsiyar.1382.mk@gmail.com
+Netherlands · [LinkedIn](https://www.linkedin.com/in/mostafa-khoshsiyar-683150158) · [Email](mailto:m.khoshsiyar.1382.mk@gmail.com)
