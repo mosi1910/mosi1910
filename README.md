@@ -1,6 +1,6 @@
 # Mostafa Khoshsiyar
 
-**MSc Cybersecurity @ Radboud University | Penetration Testing & Network Security**
+**MSc Cybersecurity at Radboud University | Penetration Testing & Network Security**
 
 Cybersecurity master's student with a background in Computer Engineering and practical experience in Linux administration, network security, and software security.
 
