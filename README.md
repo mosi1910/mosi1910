@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=240&color=0:000000,100:00ff88&text=Cybersecurity%20%7C%20Linux%20%7C%20Networking&fontSize=38&fontAlign=50&fontAlignY=50&fontColor=ffffff" />
-</div>
-
-
 # Mostafa Khoshsiyar
 
 **MSc Cybersecurity @ Radboud University | Penetration Testing & Network Security**
