@@ -34,4 +34,4 @@ cryptography.
 
 ## Contact
 
-Netherlands · [LinkedIn](https://www.linkedin.com/in/mostafa-khoshsiyar-683150158) · [Email](mailto:m.khoshsiyar.1382.mk@gmail.com)
+Netherlands · [LinkedIn](www.linkedin.com/in/mostafa-khoshsiyar) · [Email](mailto:m.khoshsiyar.1382.mk@gmail.com)
