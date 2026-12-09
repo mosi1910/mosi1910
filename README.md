@@ -12,10 +12,10 @@ cryptography.
 
 | Project | Key contributions |
 |---|---|
-| [SOC Lab](https://github.com/mosi1910/soc-lab) | Designed a segmented network, simulated attacks, developed Suricata detection rules, and automated security alerts. |
-| [libmobi Security Research](https://github.com/mosi1910/libmobi-honggfuzz-security-research) | Conducted 21 numbered fuzzing campaigns, reproduced a historical memory-safety vulnerability, and reduced corpus size by 42.57% while retaining recorded coverage. |
-| [ChaCha20 — ARM Cortex-M4](https://github.com/mosi1910/chacha20-cortex-m4-jasmin) | Implemented and optimized ChaCha20 in Jasmin, passed 708 extended differential tests, and met the hardware performance target. |
-| [Web Tracking & Privacy Analyzer](https://github.com/mosi1910/web-tracking-privacy-analyzer) | Developed a Python tool for analyzing HTTP traffic, cookies, and third-party tracking across four browsing configurations. |
+| [SOC Lab](https://github.com/mosi1910/soc-lab) | Designed a segmented network, wrote Suricata detection rules, and automated Telegram alerts in Python. |
+| [libmobi Security Research](https://github.com/mosi1910/libmobi-honggfuzz-security-research) | Ran 21 numbered fuzzing campaigns, with 17 verified final summaries. Analyzed a historical memory-safety bug and reduced the corpus size by 42.57% while retaining the same recorded coverage identifiers. |
+| [ChaCha20 - ARM Cortex-M4](https://github.com/mosi1910/chacha20-cortex-m4-jasmin) | Optimized ChaCha20 in Jasmin to 19,900.61 cycles per 1,024 bytes with aligned output on an STM32F407. All 708 extended differential cases against OpenSSL passed under QEMU. |
+| [Web Tracking & Privacy Analyzer](https://github.com/mosi1910/web-tracking-privacy-analyzer) | Built an offline Python tool that compares HTTP requests, cookie headers, and third-party domains across four browsing configurations. |
 
 ## Technical Skills
 
