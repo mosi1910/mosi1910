@@ -27,7 +27,7 @@ My interests focus on penetration testing, vulnerability analysis, and Linux sys
 ## Experience & Development
 
 - Linux administration and security internship
-- Hack The Box Academy — Penetration Tester Job Role Path (in progress)
+- Hack The Box Academy - Penetration Tester Job Role Path (in progress)
 - Nymacon CTF participant
 
 ## Contact
