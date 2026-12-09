@@ -1,10 +1,12 @@
 # Mostafa Khoshsiyar
 
-**MSc Cybersecurity at Radboud University | Penetration Testing & Network Security**
+I'm a cybersecurity master's student at Radboud University in Nijmegen.
+I'm looking for a cybersecurity internship or thesis project in the Netherlands.
 
-Cybersecurity master's student with a background in Computer Engineering and practical experience in Linux administration, network security, and software security.
-
-My interests focus on penetration testing, vulnerability analysis, and Linux systems.
+My projects cover network detection with Suricata, memory-safety
+research with Honggfuzz, and cryptographic software for ARM Cortex-M4.
+I'm interested in security engineering, penetration testing, and applied
+cryptography.
 
 ## Featured Projects
 
